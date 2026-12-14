@@ -1,0 +1,7 @@
+participant_id,recommendation_type,acceptance_rating
+1,community,5
+2,community,4
+3,community,4
+4,agent,3
+5,agent,2
+6,agent,3
